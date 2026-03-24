@@ -1,0 +1,3 @@
+fsd link:- http://localhost/campus_portal/admin.php
+
+banking project link :-http://localhost:8081/health
